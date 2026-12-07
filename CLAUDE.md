@@ -8,6 +8,8 @@ The Commons' Emergent systems Guide applies to the repo: the player's play and t
 
 @~/.claude/commons/guides/emergent-systems.md
 
+@~/.claude/commons/guides/python.md
+
 How learned play and search compare, and where each is strong, is in [docs/learning-and-search.md](docs/learning-and-search.md); research notes behind open proposals (#127 a compiled engine, #128 a learned evaluation) are in `docs/research/`.
 
 ## Keep the feedback loop tight
